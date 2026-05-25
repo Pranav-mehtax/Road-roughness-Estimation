@@ -1,18 +1,18 @@
 # Vision-Based Road Surface Roughness Estimation
 
-## 📌 Overview
+## Overview
 This project estimates road surface roughness (Smooth, Moderate, Rough) using computer vision and machine learning. It eliminates the need for physical sensors by analyzing road images from the KITTI dataset.
 
 ---
 
-## 🎯 Objectives
+## Objectives
 - Classify road surfaces into Smooth, Moderate, and Rough  
 - Build a vision-based alternative to sensor-based systems  
 - Extract meaningful texture features from images  
 
 ---
 
-## ⚙️ Methodology
+## Methodology
 
 ### 1. Image Preprocessing
 - Convert images to grayscale  
@@ -34,7 +34,7 @@ This project estimates road surface roughness (Smooth, Moderate, Rough) using co
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack
 - Python  
 - OpenCV  
 - NumPy, Pandas  
@@ -43,31 +43,29 @@ This project estimates road surface roughness (Smooth, Moderate, Rough) using co
 
 ---
 
-## 📊 Results
+## Results
 - Successfully classified road roughness using image-based features  
 - Demonstrated feasibility of replacing physical sensors  
 
 ---
 
-## 🚀 Applications
+## Applications
 - Autonomous driving  
 - Smart transportation  
 - Road condition monitoring  
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 - Heuristic labeling may introduce bias  
 - Sensitive to lighting and image quality  
 - Limited generalization  
 
 ---
 
-## 🔮 Future Work
+## Future Work
 - Implement deep learning (CNNs)  
 - Use real-world labeled datasets  
 - Deploy real-time system  
 
----
 
-## 📁 Project Structure
